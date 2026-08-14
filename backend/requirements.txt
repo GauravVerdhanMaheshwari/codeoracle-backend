@@ -8,3 +8,4 @@ javalang==0.13.0
 networkx==3.2.1
 pgvector==0.2.5
 httpx==0.27.0
+sentence-transformers
